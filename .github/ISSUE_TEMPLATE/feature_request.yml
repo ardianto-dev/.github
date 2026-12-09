@@ -1,0 +1,57 @@
+{
+  "name": "Feature request",
+  "description": "Propose a scoped improvement.",
+  "title": "[Feature]: ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Do not include credentials, private data or security vulnerability details. Follow the repository security policy for sensitive reports."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "problem",
+      "attributes": {
+        "label": "Problem",
+        "description": "Describe the need."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "proposal",
+      "attributes": {
+        "label": "Proposed improvement",
+        "description": "Describe the expected behavior."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "alternatives",
+      "attributes": {
+        "label": "Alternatives",
+        "description": "Other approaches considered."
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "acceptance",
+      "attributes": {
+        "label": "Acceptance criteria",
+        "description": "How can the result be verified?"
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}
